@@ -40,12 +40,12 @@ export const Dashboard = () => {
   }, [user]);
 
   return (
-    <div style={{ minHeight: '100vh', backgroundColor: '#171923', color: 'white' }}>
+    <div style={{ minHeight: '100vh', backgroundColor: '#f8fafc', color: '#2e66c0' }}>
       <Navbar profile={profile} />
 
       <main style={{ maxWidth: '900px', margin: '0 auto', padding: '2rem 1rem' }}>
         {loadingProfile && (
-          <p style={{ textAlign: 'center', color: '#a0aec0', marginTop: '2rem' }}>
+          <p style={{ textAlign: 'center', color: '#64748b', marginTop: '2rem' }}>
             Cargando perfil institucional...
           </p>
         )}
@@ -54,8 +54,9 @@ export const Dashboard = () => {
           <div
             style={{
               padding: '1rem',
-              backgroundColor: '#742a2a',
-              color: '#fed7d7',
+              backgroundColor: '#fee2e2',
+              color: '#991b1b',
+              border: '1px solid #fecaca',
               borderRadius: '6px',
               marginBottom: '1.5rem',
             }}

@@ -54,7 +54,7 @@ export const PatientRecordsList = ({ userEmail, refreshKey }: Props) => {
           <div 
             key={rec.id} 
             style={{ 
-              backgroundColor: '#2d3748', 
+              backgroundColor: '#d4dcea', 
               padding: '1rem', 
               borderRadius: '6px', 
               borderLeft: `5px solid ${rec.anxietyLevel >= 7 ? '#e53e3e' : rec.anxietyLevel >= 4 ? '#dd6b20' : '#38a169'}` 

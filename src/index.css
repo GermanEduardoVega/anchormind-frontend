@@ -109,3 +109,139 @@ code {
   padding: 4px 8px;
   background: var(--code-bg);
 }
+
+/* =========================================================
+   AJUSTE DE CONTRASTE CLÍNICO PARA GRABACIÓN
+   ========================================================= */
+
+/* 1. Forzar textarea con fondo claro y texto oscuro nítido */
+textarea,
+input[type="text"] {
+  background-color: #ffffff !important;
+  color: #0f172a !important;            /* Texto casi negro nítido */
+  border: 1.5px solid #cbd5e1 !important;
+  border-radius: 8px !important;
+}
+
+textarea::placeholder {
+  color: #64748b !important;            /* Placeholder visible */
+}
+
+/* 2. Tarjetas de registros anteriores en blanco con bordes definidos */
+div[style*="background"], 
+article, 
+.record-card,
+div:has(> p:contains("Relato")),
+main > div > div {
+  /* Si el contenedor tenía fondo oscuro inline, lo forzamos a tarjeta clara */
+  color: #0f172a !important;
+}
+
+/* 3. Forzar contraste absoluto en textos del historial */
+main p, 
+main span, 
+main strong, 
+main div {
+  color: #0f172a !important;            /* Elimina el gris desvaído */
+}
+
+/* Destacar las etiquetas clínicas (Fecha, Nivel, Gatillo, Técnica) */
+main strong,
+main b {
+  color: #1e3a8a !important;            /* Azul marino institucional para encabezados/etiquetas */
+  font-weight: 600 !important;
+}
+
+/* El fondo de las tarjetas de historial si vienen con estilos inline oscuros */
+main > div > div,
+main section > div {
+  background-color: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  border-left: 5px solid #2563eb !important; /* Detalle azul en el lateral */
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08) !important;
+  border-radius: 8px !important;
+}
+
+
+/* =========================================================
+   TEMA CLARO GLOBAL PARA PANEL INSTITUCIONAL / ADMIN
+   ========================================================= */
+
+/* 1. Tarjetas de métricas superiores (Total Episodios, Promedio, Casos Críticos) */
+div[style*="display: flex"][style*="gap"],
+main div:has(> h3),
+main div:has(> p) {
+  color: #0f172a !important;
+}
+
+/* Forzar que cualquier tarjeta con fondo oscuro inline pase a blanco clínico */
+div[style*="background-color: rgb(23, 25, 35)"],
+div[style*="background-color: rgb(45, 55, 72)"],
+div[style*="background-color: #2d3748"],
+div[style*="background-color: #1a202c"],
+div[style*="background: rgb(45, 55, 72)"],
+div[style*="background: #2d3748"] {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+  border: 1px solid #e2e8f0 !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06) !important;
+  border-radius: 8px !important;
+}
+
+/* Títulos de las métricas (Total Episodios, Promedio, etc.) */
+main h3, 
+main h4,
+main span[style*="color: rgb(160, 174, 192)"],
+main p[style*="color: rgb(160, 174, 192)"] {
+  color: #64748b !important; /* Gris pizarra legible */
+  font-weight: 500 !important;
+}
+
+/* 2. Barra de filtros y buscador */
+input[placeholder*="Buscar por paciente"],
+input[type="text"] {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+  border: 1.5px solid #cbd5e1 !important;
+  border-radius: 6px !important;
+}
+
+select {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+  border: 1.5px solid #cbd5e1 !important;
+  border-radius: 6px !important;
+}
+
+label, 
+main span {
+  color: #334155 !important;
+}
+
+/* 3. Tarjeta de registros clínicos de pacientes (Borde izquierdo rojo/azul) */
+div[style*="border-left"] {
+  background-color: #ffffff !important;
+  border-top: 1px solid #e2e8f0 !important;
+  border-right: 1px solid #e2e8f0 !important;
+  border-bottom: 1px solid #e2e8f0 !important;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05) !important;
+}
+
+/* Reemplazar los textos azules oscuros ilegibles por colores de alto contraste */
+div[style*="border-left"] span,
+div[style*="border-left"] p,
+div[style*="border-left"] strong {
+  color: #1e293b !important;
+}
+
+/* Destacados específicos de la auditoría */
+div[style*="border-left"] strong:first-of-type,
+div[style*="border-left"] span:first-of-type {
+  color: #1e40af !important; /* Azul marino intenso para el nombre del paciente */
+  font-weight: 600 !important;
+}
+
+/* Nivel de ansiedad y fechas */
+div[style*="border-left"] span[style*="color"] {
+  color: #475569 !important;
+}

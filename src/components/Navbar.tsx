@@ -27,7 +27,7 @@ export const Navbar = ({ profile }: Props) => {
         justifyContent: 'space-between',
         alignItems: 'center',
         padding: '1rem 2rem',
-        backgroundColor: '#1a202c',
+        backgroundColor: '#3f85f6',
         borderBottom: '1px solid #2d3748',
         color: 'white',
       }}
